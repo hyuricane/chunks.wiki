@@ -1,4 +1,4 @@
-Paginator.php find "page" in url/post parameters as current page. 
+[[https://github.com/hyuricane/chunks/blob/master/slim/Paginator.php][Paginator.php]] find "page" in url/post parameters as current page. 
 if not exists current page is 1. 
 
 
