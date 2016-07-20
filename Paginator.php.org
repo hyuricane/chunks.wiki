@@ -1,9 +1,7 @@
 [[https://github.com/hyuricane/chunks/blob/master/slim/Paginator.php][Paginator.php]] find "page" in url/post parameters as current page. 
 if not exists current page is 1. 
 
-
 usage :
-
 #+BEGIN_EXAMPLE
 $paginatedUsers = \App\Utils\Paginator::make(\App\Model\User::query());`
 $app->response->json(array(
